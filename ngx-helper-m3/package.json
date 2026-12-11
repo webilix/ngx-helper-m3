@@ -1,6 +1,6 @@
 {
     "name": "@webilix/ngx-helper-m3",
-    "version": "0.0.70",
+    "version": "0.0.72",
     "author": "Ali Amirnezhad",
     "exports": {
         ".": "./src/public-api.ts"
