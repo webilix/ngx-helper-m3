@@ -7,15 +7,19 @@
             "projectType": "library",
             "schematics": { "@schematics/angular:component": { "style": "scss" } },
             "root": "ngx-helper-m3",
-            "sourceRoot": "ngx-helper-m3/src",
+            "sourceRoot": "ngx-helper-m3",
             "prefix": "lib",
             "architect": {
                 "build": {
-                    "builder": "@angular/build:ng-packagr",
-                    "options": { "project": "ngx-helper-m3/ng-package.json" },
+                    "builder": "@angular/build:library",
+                    "options": {
+                        "tsConfig": "ngx-helper-m3/tsconfig.lib.json",
+                        "outputPath": "dist/ngx-helper-m3",
+                        "assets": ["ngx-helper-m3/ngx-helper-m3.css"]
+                    },
                     "configurations": {
                         "production": { "tsConfig": "ngx-helper-m3/tsconfig.lib.prod.json" },
-                        "development": { "tsConfig": "ngx-helper-m3/tsconfig.lib.json" }
+                        "development": { "compilationMode": "full" }
                     },
                     "defaultConfiguration": "production"
                 },

@@ -2,6 +2,9 @@
     "name": "@webilix/ngx-helper-m3",
     "version": "0.0.70",
     "author": "Ali Amirnezhad",
+    "exports": {
+        ".": "./src/public-api.ts"
+    },
     "description": "Helper library for Angular and Material 3",
     "repository": {
         "type": "git",
@@ -20,20 +23,17 @@
     },
     "homepage": "https://github.com/webilix/ngx-helper-m3#readme",
     "peerDependencies": {
-        "@angular/common": ">=22.2.3",
-        "@angular/core": ">=22.2.3",
-        "@angular/material": ">=22.2.3",
+        "@angular/common": ">=22.3.3",
+        "@angular/core": ">=22.3.3",
+        "@angular/material": ">=22.3.3",
         "@webilix/helper-library": ">=6.3.1",
         "@webilix/jalali-date-time": ">=2.0.11",
         "@maskito/angular": ">=5.6.0",
-        "@maskito/core": ">=5.6.0",
+        "@maskito/core": ">=5.7.0",
         "@maskito/kit": ">=5.6.0",
         "ng2-pdf-viewer": ">=10.4.0",
         "ol": ">=10.11.0",
         "tldts": ">=7.4.18"
-    },
-    "dependencies": {
-        "tslib": "^2.3.0"
     },
     "sideEffects": false
 }
